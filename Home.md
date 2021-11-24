@@ -8,11 +8,11 @@
 
 **Software Developer1:** Izabel Stefania Tudose
 
-**Software Developer2:** Maria Alexandra Leoveanu
+**Software Developer2:** Radu Andrei Vilnoiu
 
-**Software Developer3:** Radu Andrei Vilnoiu
+**Software Developer3:** Alexandru Iercosan-Lucaci
 
-**Software Developer4:** Alexandru Iercosan-Lucaci
+**Tester:** Maria Alexandra Leoveanu
 
 _Project material: https://drive.google.com/drive/u/0/folders/1JIsk79PqHp_tYbDbLfDI583MmCRasrZm_
 
