@@ -6,13 +6,13 @@
 
 **Team Lead:** Victor Andrei Florea
 
-**Software Developer1:** Izabel Stefania Tudose
+**Software Developer1:** Radu Andrei Vilnoiu
 
-**Software Developer2:** Radu Andrei Vilnoiu
+**Software Developer2:** Alexandru Iercosan-Lucaci
 
-**Software Developer3:** Alexandru Iercosan-Lucaci
+**Tester1:** Maria Alexandra Leoveanu
 
-**Tester:** Maria Alexandra Leoveanu
+**Tester2:** Izabel Stefania Tudose
 
 _Project material: https://drive.google.com/drive/u/0/folders/1JIsk79PqHp_tYbDbLfDI583MmCRasrZm_
 
